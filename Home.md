@@ -1,4 +1,4 @@
 Content:
-1. [Unit-Tests](../Unit-Tests)
-2. [JUnit Commits](../JUnit-Commits)
-3. [Mockito Commits](../Mockito-commits)
+1. [Unit-Tests](wiki/Unit-Tests)
+2. [JUnit Commits](wiki/JUnit-Commits)
+3. [Mockito Commits](wiki/Mockito-commits)
